@@ -1,0 +1,7 @@
+# Normaliza finales de línea entre Windows y macOS/Linux
+* text=auto
+*.png binary
+*.jpg binary
+*.obj binary
+*.glb binary
+*.blend binary
